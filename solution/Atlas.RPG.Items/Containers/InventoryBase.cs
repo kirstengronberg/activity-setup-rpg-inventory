@@ -8,7 +8,7 @@ public class InventoryBase
     public InventoryBase(int capacity)
     {
         _capacity = capacity;
-        _contents = new ItemBase[_capacity];
+        _contents = new ItemBase?[capacity];
     }
 
     public virtual bool AddItem(ItemBase item)

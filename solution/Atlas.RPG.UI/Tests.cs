@@ -1,26 +1,21 @@
 using System;
 using Atlas.RPG.Items;
+using Atlas.RPG.Items.Armors;
+using Atlas.RPG.Items.Potions;
+using Atlas.RPG.Items.Weapons;
 
 namespace Atlas.RPG.UI;
-
 public class Tests
 {
-    public static void RunBaseTests()
+      public static void RunBaseTests()
     {
         // create container with 2 slots
         var container = new InventoryBase(2);
 
-        var item1 = new ItemBase {
-            Name = "Item 1"
-        };
-
-        var item2 = new ItemBase {
-            Name = "Item 2"
-        };
-
-        var item3 = new ItemBase {
-            Name = "Item 3"
-        };
+        var item1 = new LeatherArmor();
+        var item2 = new HealthPotion(); 
+        var item3 = new Sword();
+        
 
         Console.WriteLine("Add Items Tests");
         Console.WriteLine($"Can add first item: {container.AddItem(item1)}");

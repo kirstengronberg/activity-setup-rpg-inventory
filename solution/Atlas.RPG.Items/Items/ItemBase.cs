@@ -1,11 +1,17 @@
 namespace Atlas.RPG.Items;
 
-public class ItemBase
+public abstract class ItemBase
 {
-    public string Name = string.Empty;
-    public string Description = string.Empty;
-    public double Weight { get; set; }
+    public ItemType Type { get; set; }
+    public string Name { get; set; } = string.Empty;
+    public string Description { get; set; } = string.Empty;
+    public double Weight { get; set; } 
     public decimal Value { get; set; }
+}
     
 
+
+public abstract class PotionBase : ItemBase
+{
+    public int HealingAmount { get; set; }
 }
