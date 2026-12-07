@@ -24,17 +24,17 @@ public class InventoryBase
     }
 }
 
-    public virtual bool AddItem(ItemBase item)
+    public virtual AddResult AddItem(ItemBase item)
     {
         for (int i = 0; i < _capacity; i++)
         {
             if (_contents[i] == null)
             {
                 _contents[i] = item;
-                return true;
+                return AddResult.Success;
             }
         }
-        return false;
+        return AddResult.ContainerFull;
     }
 
     public virtual ItemBase? RemoveItem(int index)

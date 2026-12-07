@@ -18,9 +18,9 @@ public class Tests
         
 
         Console.WriteLine("Add Items Tests");
-        Console.WriteLine($"Can add first item: {container.AddItem(item1)}");
-        Console.WriteLine($"Can add second item: {container.AddItem(item2)}");
-        Console.WriteLine($"Cannot add third item: {!container.AddItem(item3)}");
+        Console.WriteLine($"Can add first item: {container.AddItem(item1) == AddResult.Success}");
+        Console.WriteLine($"Can add second item: {container.AddItem(item2) == AddResult.Success}");
+        Console.WriteLine($"Cannot add third item: {container.AddItem(item3) == AddResult.ContainerFull}");
         
         Console.WriteLine("\nRemove Items Tests");
         var removed = container.RemoveItem(1);
@@ -29,6 +29,7 @@ public class Tests
         Console.WriteLine($"Removed slot is now null: {container.RemoveItem(1) == null}");
         
         Console.WriteLine("\nList Contents After Remove");
-        container.ListContents();}
+        container.ListContents();
+    }
 
 }
