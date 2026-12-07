@@ -11,6 +11,15 @@ public class InventoryBase
         _contents = new ItemBase?[capacity];
     }
 
+    public virtual void ListContents()
+    {
+        Console.WriteLine("Inventory Contents:");
+        for (int i = 0; i < _contents.Length; i++)
+        {
+            Console.WriteLine($"Item {i}: {_contents[i]?.Name ?? "Empty"}");
+        }
+}
+
     public virtual bool AddItem(ItemBase item)
     {
         for (int i = 0; i < _capacity; i++)
@@ -37,4 +46,5 @@ public class InventoryBase
         }
         return null;
     }
+ 
 }

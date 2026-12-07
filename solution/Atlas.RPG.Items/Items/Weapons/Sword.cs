@@ -11,6 +11,6 @@ public class Sword : WeaponBase
         Weight = 4;
         Value = 100; 
         }
-    }   
+}   
     
 
