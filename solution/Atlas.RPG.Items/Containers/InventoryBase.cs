@@ -13,7 +13,7 @@ public class InventoryBase
 
     public virtual void ListContents()
     {
-        Console.WriteLine("Contents:");
+        Console.WriteLine("Contents");
         Console.WriteLine("=================");
         for (int i = 0; i < _contents.Length; i++)
         {

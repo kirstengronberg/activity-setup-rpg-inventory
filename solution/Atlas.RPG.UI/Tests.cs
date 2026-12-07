@@ -22,6 +22,11 @@ public class Tests
         Console.WriteLine($"Can add second item: {container.AddItem(item2) == AddResult.Success}");
         Console.WriteLine($"Cannot add third item: {container.AddItem(item3) == AddResult.ContainerFull}");
         
+        Console.WriteLine("\nList Contents After Test");
+        container.ListContents();
+
+
+
         Console.WriteLine("\nRemove Items Tests");
         var removed = container.RemoveItem(1);
         Console.WriteLine($"Can remove item: {removed != null}");
