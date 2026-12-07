@@ -1,6 +1,6 @@
 namespace Atlas.RPG.Items;
 
-public class InventoryBase
+public abstract class InventoryBase
 {
     protected int _capacity;
     protected ItemBase?[] _contents;
