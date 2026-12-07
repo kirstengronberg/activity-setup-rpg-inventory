@@ -13,11 +13,15 @@ public class InventoryBase
 
     public virtual void ListContents()
     {
-        Console.WriteLine("Inventory Contents:");
+        Console.WriteLine("Contents:");
+        Console.WriteLine("=================");
         for (int i = 0; i < _contents.Length; i++)
         {
-            Console.WriteLine($"Item {i}: {_contents[i]?.Name ?? "Empty"}");
+            if (_contents[i] != null)
+            {
+            Console.WriteLine($"{_contents[i]!.Type} | {_contents[i]!.Name} | {_contents[i]!.Weight}kg | $ {_contents[i]!.Value}");
         }
+    }
 }
 
     public virtual bool AddItem(ItemBase item)
